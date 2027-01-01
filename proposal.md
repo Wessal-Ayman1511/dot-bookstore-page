@@ -18,6 +18,7 @@ The Dot Bookstore page today is one static page: a hero header with the shop nam
 | Accessibility | 100 | Nothing flagged on this page | Keep alt text on every book cover in the new catalogue |
 | Best practices | 96 | favicon.ico returns 404 and logs a console error | Add favicon.svg and link it in the head |
 | SEO | 90 | The document has no meta description | Add a description that names the shop, the city and the offer |
+
 Audit run on 1 January 2027 with Lighthouse 12 on Mobile. The missing meta description and the favicon 404 are already fixed on the live page; the short cache lifetime needs a host where we control the headers.
 ![Lighthouse scores before the overhaul](images/lighthouse-before.png)
 
